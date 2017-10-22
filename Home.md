@@ -31,7 +31,7 @@ Sally has a lot going on, mother of 3, full time job, extracurricular activities
 Kevin is the pastor of a good-sized church in Washington state. Kevin shares some of the same interest that Joel has in getting messages out, but he also has a passion for community interaction. For example, he would love to be able to host Q&A sessions with the community, potentially even *gasp* during the sermon. 
 
 ## Scenarios
-### ## Establishing a presence
+### Establishing a presence
 Joel is thinking I’ve already got a Website, Facebook group, email list why would I need yet another communications tool. After a brief read though he realizes this is going to be simple for me, simple for my congregation and fit’s perfectly into the other tools I used to “get the message out” also that promise of interactivity could be interesting. So, Joel creates an account for his church, adds a few basic details describing his church including Website and Facebook group info, and now Joel is presented with a whole bunch of tools for educating his members on how to use “My Christian Life” to subscribe to his churches messages. 
 ### Getting the message out
 “We’re having a baptism this evening, everybody to the river…” Joel was already planning to announce this evenings baptism on his Website, and Facebook so the content is written, he could post the content directly to his “My Christian Life” account as well, but Joel’s tech team hooked his Website’s publishing mechanism up directly to “My Christian Life” so he only publishes once and it’s all taken care of. 
